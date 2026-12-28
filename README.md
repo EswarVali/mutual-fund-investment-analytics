@@ -60,10 +60,6 @@ mutual-fund-investment-analytics/
 ├── mutual_fund_analysis.sql
 │
 ├── README.md
-│
-└── screenshots/
-    ├── excel_dashboard.png
-    └── powerbi_dashboard.png
 ```
 
 ## 🛠️ Tools & Technologies
