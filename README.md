@@ -195,10 +195,34 @@ Developed a separate interactive financial analytics dashboard using HTML, CSS a
 - Interactive charts and financial KPI calculations.
 - NAV comparisons across 24 monthly observations.
 - Searchable transaction records.
-- 
+
+*Note: The web dashboard is a standalone implementation inspired by business intelligence reporting. It is separate from Microsoft Power BI Desktop and Power BI Service.*
+
 ---
 
+## 💡 Key Analytical Questions
 
+The project explores the following business and investment-related questions:
+
+1. **Investment Trends:** How do monthly investment inflows and redemption activities change over time?
+2. **Net Investment Flows:** What is the difference between completed investments and redemptions?
+3. **Investment Preferences:** How do SIP and lump-sum contributions compare?
+4. **Fund-Category Trends:** Which fund categories attract higher net investment flows in the synthetic dataset?
+5. **Investor Segmentation:** How is investor participation distributed across geographical locations and risk profiles?
+6. **NAV Analysis:** How do historical NAV values vary across the selected mutual fund schemes?
+
+These analyses demonstrate financial data interpretation, investment activity monitoring and business intelligence reporting.
+
+## 📚 Key Learnings
+
+- Financial dataset organisation and data cleaning.
+- SQL-based financial data analysis.
+- Excel-based investment analysis and reporting.
+- Power BI data modelling and DAX calculations.
+- Interactive dashboard development using HTML, CSS and JavaScript.
+- Investment inflow, redemption and net flow analysis.
+- Investor segmentation and fund-category analysis.
+- Business intelligence and data visualisation.
 
 ## ⚠️ Disclaimer
 
