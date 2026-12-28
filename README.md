@@ -53,13 +53,10 @@ The project uses fictional/synthetic records created for analytical demonstratio
 ```text
 mutual-fund-investment-analytics/
 │
-├── index.html
-│
 ├── Mutual_Fund_Investment_Portfolio_Analytics.xlsx
-│
-├── mutual_fund_analysis.sql
-│
 ├── README.md
+├── index.html
+└── mutual_fund_analysis.sql
 ```
 
 ## 🛠️ Tools & Technologies
