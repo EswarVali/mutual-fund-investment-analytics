@@ -67,4 +67,3 @@ CALCULATE(
    - Bar chart: Fund Name vs Net Investment Flow.
    - Slicers: Transaction Date, City, Risk Profile, Category.
 
-r BI report yourself, add screenshots of the Excel dashboard and Power BI report to this repository. Keep the source data clearly labelled as synthetic.
