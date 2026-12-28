@@ -1,24 +1,26 @@
+
 # Mutual Fund Investment & Portfolio Analytics
 
 [![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-GitHub%20Pages-01B8AA?style=for-the-badge&logo=githubpages&logoColor=white)](https://eswarvali.github.io/mutual-fund-investment-analytics/)
 
 [![Tools](https://img.shields.io/badge/Tools-Excel%20%7C%20SQLite%20%7C%20Power%20BI%20%7C%20HTML%2FJS-F2C80F?style=for-the-badge)](https://github.com/EswarVali/mutual-fund-investment-analytics)
 
-> **🚀 Live Interactive Dashboard:** [Explore the Dashboard](https://eswarvali.github.io/mutual-fund-investment-analytics/)
+**An end-to-end mutual fund analytics project** exploring investor activity, SIP and lump-sum contributions, redemption patterns, monthly net investment flows, fund-category trends and historical NAV movements using Microsoft Excel, SQL (SQLite), Power BI and an interactive web dashboard.
 
-An end-to-end mutual fund analytics project exploring investor activity, SIP and lump-sum contributions, redemption patterns, monthly net investment flows, and fund-category trends using Microsoft Excel, SQL (SQLite), Power BI, and an interactive web dashboard.
+🚀 **Live Interactive Dashboard:** [Explore the Dashboard](https://eswarvali.github.io/mutual-fund-investment-analytics/)
 
 ---
 
 ## 📌 Project Objective
 
-Analyze mutual fund investment activity over a two-year period (2025–2026) to understand:
+Analyse mutual fund investment activity over a two-year period (2025–2026) to understand:
 
-- Monthly gross investments, redemptions, and net investment flows.
-- Contribution patterns across SIP, Lump Sum, and Redemption transactions.
+- Monthly gross investments, redemptions and net investment flows.
+- Contribution patterns across SIP, Lump Sum and Redemption transactions.
 - Fund-level and category-level investment trends.
 - Historical NAV movements across 12 fictional mutual funds.
-- Investor segmentation across 8 Indian cities and 3 risk profiles: Aggressive, Moderate, and Conservative.
+- Investor segmentation across 8 Indian cities and 3 risk profiles: Aggressive, Moderate and Conservative.
+- Transaction activity and investor participation patterns.
 
 ## 📊 Key Highlights
 
@@ -35,6 +37,8 @@ Based on completed transactions in the synthetic dataset:
 
 **Net Investment Flow = Gross Investments − Redemptions**
 
+All investment and redemption metrics are calculated using completed transactions only. The transaction dataset contains 700 records, including completed and non-completed transactions.
+
 ## 🗂️ Dataset Overview
 
 The project uses fictional/synthetic records created for analytical demonstration.
@@ -46,7 +50,7 @@ The project uses fictional/synthetic records created for analytical demonstratio
 | Transactions | 700 | SIP, Lump Sum and Redemption records across 2025–2026 |
 | NAV History | 288 | Synthetic monthly NAV observations (24 months × 12 funds) |
 
-**Disclaimer:** All investor names, fund names, transactions and NAV values are fictional. They do not represent actual investors, real mutual funds, or actual market performance.
+**Disclaimer:** All investor names, fund names, transactions and NAV values are fictional. They do not represent actual investors, real mutual funds or actual market performance.
 
 ## 📁 Repository Structure
 
@@ -63,39 +67,52 @@ mutual-fund-investment-analytics/
 
 | Tool | Application |
 |---|---|
-| Microsoft Excel | Data cleaning, PivotTables, formulas and dashboard reporting |
+| Microsoft Excel | Data cleaning, formulas, PivotTables and dashboard reporting |
 | SQL (SQLite) | Data aggregation, joins and financial analysis |
 | Microsoft Power BI | Data modelling, DAX measures and interactive reporting |
-| HTML, CSS, JavaScript | Interactive web dashboard |
-| GitHub Pages | Dashboard hosting and project deployment |
+| HTML | Dashboard structure |
+| CSS | Dashboard styling and responsive layout |
+| JavaScript | Dynamic filtering, KPI calculations and interactive charts |
+| GitHub Pages | Web dashboard hosting and deployment |
+
+---
 
 ## 📈 Project Walkthrough
 
 ### 1. Microsoft Excel
 
-- Organised investor, fund, transaction and NAV datasets into structured Excel tables.
-- Used data cleaning and lookup techniques to prepare financial datasets.
-- Applied PivotTables and formulas for investment and redemption analysis.
-- Developed a dashboard to present key financial metrics and monthly trends.
+Used Excel to organise, clean and analyse the financial datasets.
+
+**Key Activities:**
+
+- Organised investor, fund, transaction and NAV datasets into structured tables.
+- Applied data cleaning and lookup techniques to prepare financial datasets.
+- Used PivotTables and formulas for investment and redemption analysis.
+- Analysed transaction activity and monthly investment trends.
+- Developed an Excel dashboard to present key financial metrics and monthly trends.
 
 ### 2. SQL (SQLite)
 
-Developed analytical queries to investigate:
+Developed analytical SQL queries to investigate investment activity and financial performance.
+
+**Key Analysis:**
 
 - Transaction activity by type and status.
-- Monthly gross investments, redemptions and net flows.
+- Monthly gross investments, redemptions and net investment flows.
 - Fund-category-wise investment flows.
 - Investor participation and transaction totals.
 - Top mutual funds by net investment flow.
 - SIP versus lump-sum contribution patterns.
 
-**SQL concepts:** SELECT, WHERE, GROUP BY, ORDER BY, CASE WHEN, SUM, COUNT, AVG, LEFT JOIN and INNER JOIN.
+**SQL Concepts Used:**
 
-### 3. Power BI Desktop
+`SELECT`, `WHERE`, `GROUP BY`, `ORDER BY`, `CASE WHEN`, `SUM`, `COUNT`, `AVG`, `LEFT JOIN` and `INNER JOIN`.
 
-The Power BI reporting design uses a relational data model connecting four datasets.
+### 3. Power BI Desktop Dashboard
 
-**Data relationships:**
+Developed an interactive Power BI reporting solution using a relational data model connecting four datasets.
+
+**Data Model Relationships:**
 
 - Investors[InvestorID] → Transactions[InvestorID]
 - Funds[FundID] → Transactions[FundID]
@@ -128,42 +145,68 @@ CALCULATE(
 )
 ```
 
-**Recommended visualisations:**
+**Dashboard Visualisations:**
 
 - KPI Cards: Gross Investments, Redemptions, Net Investment Flow and Completed Transactions.
 - Monthly Trend: Gross Investments versus Redemptions.
 - Category Analysis: Investment flows by fund category.
 - Transaction Mix: SIP, Lump Sum and Redemption distribution.
-- Fund Analysis: Fund-level investment flows.
+- Fund Analysis: Fund-level investment performance.
+- Investor Analysis: Investor participation and risk-profile segmentation.
 - Slicers: Transaction Date, City, Risk Profile and Fund Category.
 
 ### 4. Interactive Web Dashboard
 
-The project also includes a standalone interactive dashboard built using HTML, CSS and JavaScript and deployed through GitHub Pages.
+Developed a separate interactive financial analytics dashboard using HTML, CSS and JavaScript and deployed it through GitHub Pages.
 
-**Live Dashboard:** [https://eswarvali.github.io/mutual-fund-investment-analytics/](https://eswarvali.github.io/mutual-fund-investment-analytics/)
+**Live Dashboard:** [Explore the Interactive Dashboard](https://eswarvali.github.io/mutual-fund-investment-analytics/)
 
-**Dashboard Features:**
+#### Dashboard Pages & Features
 
-- Four report pages: Executive Overview, Fund & NAV Analysis, Investor Insights and Transactions Matrix.
+**Executive Overview**
+
+- KPI cards displaying Gross Investments, Redemptions, Net Investment Flow, Transactions, Active Investors and Active Funds.
+- Monthly cash flow trend comparing investments and redemptions.
+- Investment mix by transaction type.
+- Net investment flow by fund category.
+- Gross investment distribution by investor risk profile.
+
+**Fund & NAV Analysis**
+
+- Interactive 24-month historical NAV comparison.
+- Dynamic fund selection and Top 3 fund comparison.
+- Fund-level performance summary and category-wise information.
+
+**Investor Insights**
+
+- Investor segmentation across geographical locations.
+- Risk-profile-based investor analysis.
+- Investment activity and participation trends.
+
+**Transactions Matrix**
+
+- Searchable transaction records.
+- Transaction-level financial information.
+- Dynamic filtering and conditional data visualisation.
+
+**Interactive Features**
+
 - Dynamic filtering by Year, Status, Risk Profile, City and Category.
-- Interactive NAV comparison across 24 monthly observations.
-- Searchable transaction records with conditional data bars.
-- Interactive charts and financial KPI summaries.
+- Interactive charts and financial KPI calculations.
+- NAV comparisons across 24 monthly observations.
+- Searchable transaction records.
+- 
+---
 
-*Note: The GitHub Pages dashboard is a standalone web implementation inspired by Power BI reporting. It is separate from Power BI Desktop and Power BI Service.*
 
-## 💡 Key Business Insights
 
-The analysis focuses on identifying:
+## ⚠️ Disclaimer
 
-1. **Investment trends:** Understanding monthly investment inflows and redemption activity.
-2. **Net investment flows:** Evaluating the difference between completed investments and redemptions.
-3. **Investment preferences:** Comparing SIP and lump-sum transaction activity.
-4. **Fund-category trends:** Identifying categories attracting higher net investment flows.
-5. **Investor segmentation:** Exploring investor participation across geographical locations and risk profiles.
+This project is developed strictly for educational and portfolio demonstration purposes.
 
-These insights are derived from the fictional demonstration dataset and should not be interpreted as actual market research.
+All investor profiles, mutual fund schemes, transactions and NAV values are fictional and synthetically generated.
+
+The analysis does not represent actual investment products, real investor behaviour or financial market performance. It should not be considered investment advice.
 
 ## 👨‍💻 Author
 
