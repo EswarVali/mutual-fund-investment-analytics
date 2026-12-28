@@ -67,15 +67,4 @@ CALCULATE(
    - Bar chart: Fund Name vs Net Investment Flow.
    - Slicers: Transaction Date, City, Risk Profile, Category.
 
-## Important analytical note
-This project analyses transaction cash flows, not portfolio performance. NAV History is included for a future NAV trend / return-analysis extension. Do not describe net investment flow as investor profit or investment return. The synthetic NAV series must not be presented as actual fund NAVs.
-
-## Suggested resume wording
-- Built a mutual fund analytics project using fictional investor, fund, transaction and historical NAV datasets.
-- Analysed SIP, lump-sum and redemption activity to evaluate investor participation and monthly net investment flows.
-- Used Excel tables, formulas and dashboard charts to summarise investment activity and category-wise trends.
-- Wrote SQL queries for investor participation, monthly flows and fund-category analysis.
-- Prepared a Power BI dashboard blueprint with KPI measures, relationship design and interactive visual recommendations.
-
-## Next improvement
-After completing the Power BI report yourself, add screenshots of the Excel dashboard and Power BI report to this repository. Keep the source data clearly labelled as synthetic.
+r BI report yourself, add screenshots of the Excel dashboard and Power BI report to this repository. Keep the source data clearly labelled as synthetic.
